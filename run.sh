@@ -363,7 +363,7 @@ elif [ "$ARCH" = "aarch64" ] || [ "$ARCH" = "x86_64" ]; then
 
 	( set -x ;
 
-	$SUDO docker run --gpus all -it --rm --network=host \
+	$SUDO docker run --runtime=nvidia -it --rm --network=host \
 		--shm-size=8g \
 		--ulimit memlock=-1 \
 		--ulimit stack=67108864 \
